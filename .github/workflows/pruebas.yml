@@ -33,7 +33,7 @@ jobs:
         run: pytest -v
       # 5. Crear la imagen
       - name: Construir la imagen de Docker
-        run: docker build -t ghcr.io/ddbdelgado-collab/clase-3-12-2026:1-0.0 .
+        run: docker build -t ghcr.io/ddbdelgado-collab/tarea-6.1-daniel:1-0.0 .
 
       # 6. Login a GitHub - se debe crear la variable o secret GHCR_PATH
       - name: Login en Github registry
@@ -41,4 +41,4 @@ jobs:
 
       # 7. Publicar la imagen creada
       - name: Publicar la imagen
-        run: docker push ghcr.io/ddbdelgado-collab/clase-3-12-2026:1-0.0
+        run: docker push ghcr.io/ddbdelgado-collab/tarea-6.1-daniel:1-0.0
